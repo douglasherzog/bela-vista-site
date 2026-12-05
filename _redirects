@@ -1,4 +1,3 @@
-/quartos /apartamentos 301
-/suites/* /suites 301
+/quartos /apartamentos/ 301
 /admin* / 302
 /login / 302
