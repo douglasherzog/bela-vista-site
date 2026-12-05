@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  
+  
+  <meta name="robots" content="index,follow" />
+  <meta name="description" content="Motel Bela Vista em Rio Pardo/RS. Conforto, privacidade e atendimento 24h." />
+  <link rel="canonical" href="https://motelbelavista.com.br/apartamentos" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Motel Bela Vista" />
+  <meta property="og:title" content="Motel Bela Vista — Rio Pardo/RS" />
+  <meta property="og:description" content="Motel Bela Vista em Rio Pardo/RS. Conforto, privacidade e atendimento 24h." />
+  <meta property="og:url" content="https://motelbelavista.com.br/apartamentos" />
+  <meta property="og:image" content="https://motelbelavista.com.br/static/img/logo.png" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Motel Bela Vista — Rio Pardo/RS" />
+  <meta name="twitter:description" content="Motel Bela Vista em Rio Pardo/RS. Conforto, privacidade e atendimento 24h." />
+  <meta name="twitter:image" content="https://motelbelavista.com.br/static/img/logo.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Motel Bela Vista",
+    "url": "https://motelbelavista.com.br/",
+    "image": "https://motelbelavista.com.br/static/img/logo.png",
+    "telephone": ["+55 51 99584-3009"],
+    "email": "motelbelavistarp@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Guarani, 212, Rio Pardo - RS, 96640-000, Brasil",
+      "addressLocality": "Rio Pardo",
+      "addressRegion": "RS",
+      "postalCode": "96640-000",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -29.97660778754643,
+      "longitude": -52.37178154232816
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Motel%20Bela%20Vista%2C%20Rua%20Guarani%20212%2C%20Rio%20Pardo%20RS%2C%20CEP%2096640-000%2C%20Brasil"
+  }
+  </script>
+  
+  <title>Apartamentos — Motel Bela Vista</title>
+  <link rel="icon" href="/static/img/favicon.png" type="image/png" />
+  <link rel="icon" href="/static/img/logo.svg" type="image/svg+xml" />
+  <link rel="shortcut icon" href="/static/img/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/static/img/favicon.png" />
+  <style>
+    :root{ --bg:#0b1020; --card:#121a33; --muted:#9fb3d1; --text:#e8eef7; --primary:#C2185B; --accent:#ffd166; --danger:#ff6b6b; --radius:14px; }
+    *{ box-sizing:border-box }
+    body{ margin:0; font-family:Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial; background:var(--bg); color:var(--text) }
+    a{ color:var(--primary); text-decoration:none }
+    header{ position:sticky; top:0; backdrop-filter: blur(6px); background:rgba(11,16,32,.6); border-bottom:1px solid rgba(255,255,255,.06) }
+    .container{ max-width:1100px; margin:0 auto; padding:24px }
+    .brand{ display:flex; gap:12px; align-items:center }
+    .contact-line{ margin-top:8px; color:var(--muted); display:flex; gap:6px; flex-wrap:wrap; align-items:center }
+    .logo{ width:50px; height:50px; border-radius:8px; display:block; object-fit:contain; background:transparent }
+    .title{ font-weight:700; letter-spacing:.3px }
+    .subtitle{ color:var(--muted); font-size:.95rem }
+    main{ padding:32px 0 }
+    .card{ background:var(--card); border:1px solid rgba(255,255,255,.06); border-radius:var(--radius); padding:20px }
+    .grid{ display:grid; gap:16px }
+    .cols-2{ grid-template-columns:repeat(2, minmax(0, 1fr)) }
+    .btn{ display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border-radius:10px; border:1px solid rgba(255,255,255,.08); background:#1a254a; color:#eaf1fb; font: inherit; font-size: 1rem; line-height: 1.15 }
+    .btn:hover{ background:#223062 }
+    .badge{ display:inline-block; padding:4px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.12); color:#dbe7fb; background:#14204a; font-size:.85rem }
+    .table-wrap{ overflow:auto; -webkit-overflow-scrolling:touch }
+    .scroll-hint{ display:none; margin:0 0 10px; padding:8px 10px; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:rgba(255,209,102,.12); color:#ffe7a6; font-size:.92rem; font-weight:700; line-height:1.25 }
+    .price-table{ width:100%; min-width:520px; border-collapse:collapse }
+    .price-table th{ position:sticky; top:0; z-index:2; background:var(--card); padding:8px 10px !important; border-bottom:1px solid rgba(255,255,255,.08) !important }
+    .price-table td{ padding:10px 10px !important }
+    footer{ border-top:1px solid rgba(255,255,255,.06); color:var(--muted) }
+    .mapbar{ position:relative; height:300px; background:rgba(10,14,28,.95); border-top:1px solid rgba(255,255,255,.1); margin-top:24px }
+    .mapbar .wrap{ max-width:1100px; margin:0 auto; height:100%; padding:12px 24px; display:grid; grid-template-columns: 1fr 1.2fr; gap:16px; align-items:stretch }
+    .mapbar .info{ display:flex; flex-direction:column; gap:8px }
+    .mapbar .info .line{ color:#d4def0 }
+    .mapbar .info .label{ color:var(--muted); font-size:.9rem }
+    .mapbar iframe{ width:100%; height:100%; border:0; display:block; border-radius:10px }
+    /* Admin forms */
+    .form{ display:grid; gap:14px }
+    .form .row{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px }
+    .field label{ display:block; margin:0 0 6px; font-weight:600; color:var(--muted) }
+    .field input, .field textarea, .field select{ width:100%; padding:10px 12px; border-radius:10px; border:1px solid rgba(255,255,255,.12); background:#0f1730; color:#eaf1fb }
+    .actions{ margin-top:16px; display:flex; gap:10px; flex-wrap:wrap }
+
+    @media (max-width: 640px){
+      header{ position:sticky; top:0; z-index:50 }
+      .container{ padding:16px }
+      main{ padding:18px 0 }
+      .card{ padding:16px }
+      .logo{ width:42px; height:42px }
+      .title{ font-size:1.05rem }
+      .subtitle{ font-size:.95rem }
+      .scroll-hint{ display:block }
+      .contact-line{ font-size:.92rem; flex-direction:column; align-items:flex-start }
+      .contact-line a{ display:block }
+      .contact-line .sep{ display:none }
+      header .container{ flex-direction:column; align-items:flex-start !important }
+      nav{ display:none }
+      .btn{ padding:11px 14px }
+      .grid.cols-2{ grid-template-columns:1fr }
+      .price-table{ min-width:460px }
+      .price-table th{ font-size:.9rem; padding:7px 8px !important }
+      .price-table td{ font-size:.92rem; padding:8px 8px !important }
+      .mapbar{ height:auto }
+      .mapbar .wrap{ grid-template-columns:1fr; padding:12px 16px }
+      .mapbar iframe{ height:260px }
+      .form .row{ grid-template-columns:1fr }
+      .actions{ flex-direction:column; align-items:stretch }
+      .actions .btn{ width:100%; justify-content:center }
+    }
+
+    @media (max-width: 380px){
+      .container{ padding:14px }
+      .card{ padding:14px }
+    }
+  </style>
+</head>
+<body style="--primary: #C2185B">
+  <header>
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:16px;">
+      <div class="brand">
+        <img class="logo" src="/static/img/logo.svg" alt="Motel Bela Vista" />
+        <div>
+          <div class="title">Motel Bela Vista</div>
+          <div class="subtitle">Rio Pardo/RS — conforto e privacidade — Atendimento 24h</div>
+          <div class="contact-line">
+            <span>Telefone/WhatsApp:</span>
+            <a href="https://wa.me/5551995843009?text=Ol%C3%A1%2C+gostaria+de+informa%C3%A7%C3%B5es" target="_blank">(51)99584-3009</a>
+          </div>
+          <div class="subtitle" style="margin-top:6px; font-size:.92rem">Dica: clique nos telefones para abrir o WhatsApp.</div>
+          <div style="margin-top:8px; display:flex; flex-direction:column; align-items:center; text-align:center; padding:6px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.14); background:rgba(255,209,102,.12); color:#ffe7a6; font-weight:600; font-size:.92rem; line-height:1.2">
+            <div>Reservas mediante pagamento adiantado por PIX.</div>
+          </div>
+        </div>
+      </div>
+      <nav style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="btn" href="/">Início</a>
+        <a class="btn" href="/sobre">Sobre</a>
+        <a class="btn" href="/apartamentos">Apartamentos</a>
+        <a class="btn" href="/contato">Contato</a>
+        
+          
+        
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+  <h1 style="margin:0 0 12px">Apartamentos</h1>
+  <div class="card" style="margin:0 0 16px">
+    <h2 id="tabela-de-precos" style="margin:0 0 10px">Tabela de preços</h2>
+    <div class="scroll-hint">Posicione na tabela de preços e aguarde rolar para o lado para ver os valores da suíte com hidromassagem, ou então role manualmente.</div>
+    <div class="table-wrap">
+      <table class="price-table">
+        <thead>
+          <tr style="text-align:left; color:#a9b9d4">
+            <th style="padding:8px 10px; border-bottom:1px solid rgba(255,255,255,.08)">Tempo de permanência</th>
+            <th style="padding:8px 10px; border-bottom:1px solid rgba(255,255,255,.08)">Apartamento</th>
+            <th style="padding:8px 10px; border-bottom:1px solid rgba(255,255,255,.08)">Suíte</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:10px 10px">Até 1h</td>
+            <td style="padding:10px 10px">R$ 85,00</td>
+            <td style="padding:10px 10px">R$ 130,00</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 10px">De 1h a 1h30</td>
+            <td style="padding:10px 10px">R$ 110,00</td>
+            <td style="padding:10px 10px">R$ 160,00</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 10px">De 1h30 a 2h</td>
+            <td style="padding:10px 10px">R$ 145,00</td>
+            <td style="padding:10px 10px">R$ 190,00</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 10px">De 2h a 2h30</td>
+            <td style="padding:10px 10px">R$ 160,00</td>
+            <td style="padding:10px 10px">R$ 220,00</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 10px">De 2h30 a 3h</td>
+            <td style="padding:10px 10px">R$ 180,00</td>
+            <td style="padding:10px 10px">R$ 235,00</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 10px">De 3h a 3h30</td>
+            <td style="padding:10px 10px">R$ 195,00</td>
+            <td style="padding:10px 10px">R$ 250,00</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 10px">De 3h30 a 4h</td>
+            <td style="padding:10px 10px">R$ 220,00</td>
+            <td style="padding:10px 10px">R$ 280,00</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 10px">De 4h a 12h (Pernoite)</td>
+            <td style="padding:10px 10px">R$ 240,00</td>
+            <td style="padding:10px 10px">R$ 320,00</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="subtitle" style="margin-top:10px">Valores válidos para casal.</div>
+  </div>
+
+  <script>
+    (function(){
+      try {
+        if (!window.matchMedia || !window.matchMedia('(max-width: 640px)').matches) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var wrap = document.querySelector('.table-wrap');
+        if (!wrap) return;
+        var stopped = false;
+        function stop(){ stopped = true; }
+        wrap.addEventListener('touchstart', stop, {passive:true});
+        wrap.addEventListener('touchmove', stop, {passive:true});
+        wrap.addEventListener('wheel', stop, {passive:true});
+
+        function animate(from, to, duration, done){
+          var start = null;
+          function step(ts){
+            if (stopped) return;
+            if (start === null) start = ts;
+            var t = Math.min(1, (ts - start) / duration);
+            var eased = t < 0.5 ? (2*t*t) : (1 - Math.pow(-2*t + 2, 2)/2);
+            wrap.scrollLeft = from + (to - from) * eased;
+            if (t < 1) requestAnimationFrame(step); else if (done) done();
+          }
+          requestAnimationFrame(step);
+        }
+
+        function runOnce(){
+          if (stopped) return;
+          var max = wrap.scrollWidth - wrap.clientWidth;
+          if (max <= 16) return;
+          animate(0, max, 2600, function(){
+            if (stopped) return;
+            setTimeout(function(){ animate(max, 0, 2600); }, 500);
+          });
+        }
+
+        var ran = false;
+        var io = new IntersectionObserver(function(entries){
+          if (ran) return;
+          for (var i=0;i<entries.length;i++){
+            if (entries[i].isIntersecting){
+              ran = true;
+              runOnce();
+              try { io.disconnect(); } catch(e) {}
+              break;
+            }
+          }
+        }, {threshold: 0.35});
+        io.observe(wrap);
+      } catch(e) {}
+    })();
+  </script>
+
+  <div class="card">
+    <h2 style="margin:0 0 10px">Fotos dos apartamentos</h2>
+    
+      <div style="display:grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap:8px">
+        
+          <img src="/fotos-apartamentos-web/3N5A0404-600.webp" srcset="/fotos-apartamentos-web/3N5A0404-600.webp 600w, /fotos-apartamentos-web/3N5A0404.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0387-600.webp" srcset="/fotos-apartamentos-web/3N5A0387-600.webp 600w, /fotos-apartamentos-web/3N5A0387.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0377-600.webp" srcset="/fotos-apartamentos-web/3N5A0377-600.webp 600w, /fotos-apartamentos-web/3N5A0377.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0527-600.webp" srcset="/fotos-apartamentos-web/3N5A0527-600.webp 600w, /fotos-apartamentos-web/3N5A0527.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0471-600.webp" srcset="/fotos-apartamentos-web/3N5A0471-600.webp 600w, /fotos-apartamentos-web/3N5A0471.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0568-600.webp" srcset="/fotos-apartamentos-web/3N5A0568-600.webp 600w, /fotos-apartamentos-web/3N5A0568.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0482-600.webp" srcset="/fotos-apartamentos-web/3N5A0482-600.webp 600w, /fotos-apartamentos-web/3N5A0482.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0366-600.webp" srcset="/fotos-apartamentos-web/3N5A0366-600.webp 600w, /fotos-apartamentos-web/3N5A0366.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0579-600.webp" srcset="/fotos-apartamentos-web/3N5A0579-600.webp 600w, /fotos-apartamentos-web/3N5A0579.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0458-600.webp" srcset="/fotos-apartamentos-web/3N5A0458-600.webp 600w, /fotos-apartamentos-web/3N5A0458.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0465-600.webp" srcset="/fotos-apartamentos-web/3N5A0465-600.webp 600w, /fotos-apartamentos-web/3N5A0465.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0550-600.webp" srcset="/fotos-apartamentos-web/3N5A0550-600.webp 600w, /fotos-apartamentos-web/3N5A0550.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0586-600.webp" srcset="/fotos-apartamentos-web/3N5A0586-600.webp 600w, /fotos-apartamentos-web/3N5A0586.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0477-600.webp" srcset="/fotos-apartamentos-web/3N5A0477-600.webp 600w, /fotos-apartamentos-web/3N5A0477.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0445-600.webp" srcset="/fotos-apartamentos-web/3N5A0445-600.webp 600w, /fotos-apartamentos-web/3N5A0445.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0507-600.webp" srcset="/fotos-apartamentos-web/3N5A0507-600.webp 600w, /fotos-apartamentos-web/3N5A0507.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0481-600.webp" srcset="/fotos-apartamentos-web/3N5A0481-600.webp 600w, /fotos-apartamentos-web/3N5A0481.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0514-600.webp" srcset="/fotos-apartamentos-web/3N5A0514-600.webp 600w, /fotos-apartamentos-web/3N5A0514.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0406-600.webp" srcset="/fotos-apartamentos-web/3N5A0406-600.webp 600w, /fotos-apartamentos-web/3N5A0406.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0376-600.webp" srcset="/fotos-apartamentos-web/3N5A0376-600.webp 600w, /fotos-apartamentos-web/3N5A0376.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0409-600.webp" srcset="/fotos-apartamentos-web/3N5A0409-600.webp 600w, /fotos-apartamentos-web/3N5A0409.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0436-600.webp" srcset="/fotos-apartamentos-web/3N5A0436-600.webp 600w, /fotos-apartamentos-web/3N5A0436.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0405-600.webp" srcset="/fotos-apartamentos-web/3N5A0405-600.webp 600w, /fotos-apartamentos-web/3N5A0405.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0511-600.webp" srcset="/fotos-apartamentos-web/3N5A0511-600.webp 600w, /fotos-apartamentos-web/3N5A0511.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0457-600.webp" srcset="/fotos-apartamentos-web/3N5A0457-600.webp 600w, /fotos-apartamentos-web/3N5A0457.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0429-600.webp" srcset="/fotos-apartamentos-web/3N5A0429-600.webp 600w, /fotos-apartamentos-web/3N5A0429.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0368-600.webp" srcset="/fotos-apartamentos-web/3N5A0368-600.webp 600w, /fotos-apartamentos-web/3N5A0368.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0382-600.webp" srcset="/fotos-apartamentos-web/3N5A0382-600.webp 600w, /fotos-apartamentos-web/3N5A0382.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0569-600.webp" srcset="/fotos-apartamentos-web/3N5A0569-600.webp 600w, /fotos-apartamentos-web/3N5A0569.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0425-600.webp" srcset="/fotos-apartamentos-web/3N5A0425-600.webp 600w, /fotos-apartamentos-web/3N5A0425.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0434-600.webp" srcset="/fotos-apartamentos-web/3N5A0434-600.webp 600w, /fotos-apartamentos-web/3N5A0434.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0467-600.webp" srcset="/fotos-apartamentos-web/3N5A0467-600.webp 600w, /fotos-apartamentos-web/3N5A0467.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0426-600.webp" srcset="/fotos-apartamentos-web/3N5A0426-600.webp 600w, /fotos-apartamentos-web/3N5A0426.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0536-600.webp" srcset="/fotos-apartamentos-web/3N5A0536-600.webp 600w, /fotos-apartamentos-web/3N5A0536.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0500-600.webp" srcset="/fotos-apartamentos-web/3N5A0500-600.webp 600w, /fotos-apartamentos-web/3N5A0500.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0566-600.webp" srcset="/fotos-apartamentos-web/3N5A0566-600.webp 600w, /fotos-apartamentos-web/3N5A0566.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0475-600.webp" srcset="/fotos-apartamentos-web/3N5A0475-600.webp 600w, /fotos-apartamentos-web/3N5A0475.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0544-600.webp" srcset="/fotos-apartamentos-web/3N5A0544-600.webp 600w, /fotos-apartamentos-web/3N5A0544.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0502-600.webp" srcset="/fotos-apartamentos-web/3N5A0502-600.webp 600w, /fotos-apartamentos-web/3N5A0502.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0508-600.webp" srcset="/fotos-apartamentos-web/3N5A0508-600.webp 600w, /fotos-apartamentos-web/3N5A0508.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0437-600.webp" srcset="/fotos-apartamentos-web/3N5A0437-600.webp 600w, /fotos-apartamentos-web/3N5A0437.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0501-600.webp" srcset="/fotos-apartamentos-web/3N5A0501-600.webp 600w, /fotos-apartamentos-web/3N5A0501.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0520-600.webp" srcset="/fotos-apartamentos-web/3N5A0520-600.webp 600w, /fotos-apartamentos-web/3N5A0520.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0466-600.webp" srcset="/fotos-apartamentos-web/3N5A0466-600.webp 600w, /fotos-apartamentos-web/3N5A0466.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0428-600.webp" srcset="/fotos-apartamentos-web/3N5A0428-600.webp 600w, /fotos-apartamentos-web/3N5A0428.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0562-600.webp" srcset="/fotos-apartamentos-web/3N5A0562-600.webp 600w, /fotos-apartamentos-web/3N5A0562.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0394-600.webp" srcset="/fotos-apartamentos-web/3N5A0394-600.webp 600w, /fotos-apartamentos-web/3N5A0394.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0537-600.webp" srcset="/fotos-apartamentos-web/3N5A0537-600.webp 600w, /fotos-apartamentos-web/3N5A0537.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0427-600.webp" srcset="/fotos-apartamentos-web/3N5A0427-600.webp 600w, /fotos-apartamentos-web/3N5A0427.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0558-600.webp" srcset="/fotos-apartamentos-web/3N5A0558-600.webp 600w, /fotos-apartamentos-web/3N5A0558.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0369-600.webp" srcset="/fotos-apartamentos-web/3N5A0369-600.webp 600w, /fotos-apartamentos-web/3N5A0369.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0587-600.webp" srcset="/fotos-apartamentos-web/3N5A0587-600.webp 600w, /fotos-apartamentos-web/3N5A0587.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0483-600.webp" srcset="/fotos-apartamentos-web/3N5A0483-600.webp 600w, /fotos-apartamentos-web/3N5A0483.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0492-600.webp" srcset="/fotos-apartamentos-web/3N5A0492-600.webp 600w, /fotos-apartamentos-web/3N5A0492.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0578-600.webp" srcset="/fotos-apartamentos-web/3N5A0578-600.webp 600w, /fotos-apartamentos-web/3N5A0578.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0489-600.webp" srcset="/fotos-apartamentos-web/3N5A0489-600.webp 600w, /fotos-apartamentos-web/3N5A0489.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0463-600.webp" srcset="/fotos-apartamentos-web/3N5A0463-600.webp 600w, /fotos-apartamentos-web/3N5A0463.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0396-600.webp" srcset="/fotos-apartamentos-web/3N5A0396-600.webp 600w, /fotos-apartamentos-web/3N5A0396.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0519-600.webp" srcset="/fotos-apartamentos-web/3N5A0519-600.webp 600w, /fotos-apartamentos-web/3N5A0519.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0468-600.webp" srcset="/fotos-apartamentos-web/3N5A0468-600.webp 600w, /fotos-apartamentos-web/3N5A0468.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0496-600.webp" srcset="/fotos-apartamentos-web/3N5A0496-600.webp 600w, /fotos-apartamentos-web/3N5A0496.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0408-600.webp" srcset="/fotos-apartamentos-web/3N5A0408-600.webp 600w, /fotos-apartamentos-web/3N5A0408.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0439-600.webp" srcset="/fotos-apartamentos-web/3N5A0439-600.webp 600w, /fotos-apartamentos-web/3N5A0439.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0410-600.webp" srcset="/fotos-apartamentos-web/3N5A0410-600.webp 600w, /fotos-apartamentos-web/3N5A0410.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0504-600.webp" srcset="/fotos-apartamentos-web/3N5A0504-600.webp 600w, /fotos-apartamentos-web/3N5A0504.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0418-600.webp" srcset="/fotos-apartamentos-web/3N5A0418-600.webp 600w, /fotos-apartamentos-web/3N5A0418.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0443-600.webp" srcset="/fotos-apartamentos-web/3N5A0443-600.webp 600w, /fotos-apartamentos-web/3N5A0443.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0517-600.webp" srcset="/fotos-apartamentos-web/3N5A0517-600.webp 600w, /fotos-apartamentos-web/3N5A0517.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0548-600.webp" srcset="/fotos-apartamentos-web/3N5A0548-600.webp 600w, /fotos-apartamentos-web/3N5A0548.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0372-600.webp" srcset="/fotos-apartamentos-web/3N5A0372-600.webp 600w, /fotos-apartamentos-web/3N5A0372.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0497-600.webp" srcset="/fotos-apartamentos-web/3N5A0497-600.webp 600w, /fotos-apartamentos-web/3N5A0497.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0449-600.webp" srcset="/fotos-apartamentos-web/3N5A0449-600.webp 600w, /fotos-apartamentos-web/3N5A0449.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0503-600.webp" srcset="/fotos-apartamentos-web/3N5A0503-600.webp 600w, /fotos-apartamentos-web/3N5A0503.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0419-600.webp" srcset="/fotos-apartamentos-web/3N5A0419-600.webp 600w, /fotos-apartamentos-web/3N5A0419.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0493-600.webp" srcset="/fotos-apartamentos-web/3N5A0493-600.webp 600w, /fotos-apartamentos-web/3N5A0493.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0585-600.webp" srcset="/fotos-apartamentos-web/3N5A0585-600.webp 600w, /fotos-apartamentos-web/3N5A0585.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0385-600.webp" srcset="/fotos-apartamentos-web/3N5A0385-600.webp 600w, /fotos-apartamentos-web/3N5A0385.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0407-600.webp" srcset="/fotos-apartamentos-web/3N5A0407-600.webp 600w, /fotos-apartamentos-web/3N5A0407.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0525-600.webp" srcset="/fotos-apartamentos-web/3N5A0525-600.webp 600w, /fotos-apartamentos-web/3N5A0525.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0575-600.webp" srcset="/fotos-apartamentos-web/3N5A0575-600.webp 600w, /fotos-apartamentos-web/3N5A0575.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0512-600.webp" srcset="/fotos-apartamentos-web/3N5A0512-600.webp 600w, /fotos-apartamentos-web/3N5A0512.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0444-600.webp" srcset="/fotos-apartamentos-web/3N5A0444-600.webp 600w, /fotos-apartamentos-web/3N5A0444.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0554-600.webp" srcset="/fotos-apartamentos-web/3N5A0554-600.webp 600w, /fotos-apartamentos-web/3N5A0554.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0459-600.webp" srcset="/fotos-apartamentos-web/3N5A0459-600.webp 600w, /fotos-apartamentos-web/3N5A0459.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0582-600.webp" srcset="/fotos-apartamentos-web/3N5A0582-600.webp 600w, /fotos-apartamentos-web/3N5A0582.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0480-600.webp" srcset="/fotos-apartamentos-web/3N5A0480-600.webp 600w, /fotos-apartamentos-web/3N5A0480.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0485-600.webp" srcset="/fotos-apartamentos-web/3N5A0485-600.webp 600w, /fotos-apartamentos-web/3N5A0485.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0379-600.webp" srcset="/fotos-apartamentos-web/3N5A0379-600.webp 600w, /fotos-apartamentos-web/3N5A0379.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0373-600.webp" srcset="/fotos-apartamentos-web/3N5A0373-600.webp 600w, /fotos-apartamentos-web/3N5A0373.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0581-600.webp" srcset="/fotos-apartamentos-web/3N5A0581-600.webp 600w, /fotos-apartamentos-web/3N5A0581.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0380-600.webp" srcset="/fotos-apartamentos-web/3N5A0380-600.webp 600w, /fotos-apartamentos-web/3N5A0380.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0474-600.webp" srcset="/fotos-apartamentos-web/3N5A0474-600.webp 600w, /fotos-apartamentos-web/3N5A0474.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0421-600.webp" srcset="/fotos-apartamentos-web/3N5A0421-600.webp 600w, /fotos-apartamentos-web/3N5A0421.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0460-600.webp" srcset="/fotos-apartamentos-web/3N5A0460-600.webp 600w, /fotos-apartamentos-web/3N5A0460.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0479-600.webp" srcset="/fotos-apartamentos-web/3N5A0479-600.webp 600w, /fotos-apartamentos-web/3N5A0479.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0430-600.webp" srcset="/fotos-apartamentos-web/3N5A0430-600.webp 600w, /fotos-apartamentos-web/3N5A0430.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0450-600.webp" srcset="/fotos-apartamentos-web/3N5A0450-600.webp 600w, /fotos-apartamentos-web/3N5A0450.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0397-600.webp" srcset="/fotos-apartamentos-web/3N5A0397-600.webp 600w, /fotos-apartamentos-web/3N5A0397.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0526-600.webp" srcset="/fotos-apartamentos-web/3N5A0526-600.webp 600w, /fotos-apartamentos-web/3N5A0526.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0478-600.webp" srcset="/fotos-apartamentos-web/3N5A0478-600.webp 600w, /fotos-apartamentos-web/3N5A0478.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0529-600.webp" srcset="/fotos-apartamentos-web/3N5A0529-600.webp 600w, /fotos-apartamentos-web/3N5A0529.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0383-600.webp" srcset="/fotos-apartamentos-web/3N5A0383-600.webp 600w, /fotos-apartamentos-web/3N5A0383.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0431-600.webp" srcset="/fotos-apartamentos-web/3N5A0431-600.webp 600w, /fotos-apartamentos-web/3N5A0431.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0495-600.webp" srcset="/fotos-apartamentos-web/3N5A0495-600.webp 600w, /fotos-apartamentos-web/3N5A0495.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0381-600.webp" srcset="/fotos-apartamentos-web/3N5A0381-600.webp 600w, /fotos-apartamentos-web/3N5A0381.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0535-600.webp" srcset="/fotos-apartamentos-web/3N5A0535-600.webp 600w, /fotos-apartamentos-web/3N5A0535.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0539-600.webp" srcset="/fotos-apartamentos-web/3N5A0539-600.webp 600w, /fotos-apartamentos-web/3N5A0539.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0567-600.webp" srcset="/fotos-apartamentos-web/3N5A0567-600.webp 600w, /fotos-apartamentos-web/3N5A0567.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0400-600.webp" srcset="/fotos-apartamentos-web/3N5A0400-600.webp 600w, /fotos-apartamentos-web/3N5A0400.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0367-600.webp" srcset="/fotos-apartamentos-web/3N5A0367-600.webp 600w, /fotos-apartamentos-web/3N5A0367.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0388-600.webp" srcset="/fotos-apartamentos-web/3N5A0388-600.webp 600w, /fotos-apartamentos-web/3N5A0388.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0442-600.webp" srcset="/fotos-apartamentos-web/3N5A0442-600.webp 600w, /fotos-apartamentos-web/3N5A0442.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0565-600.webp" srcset="/fotos-apartamentos-web/3N5A0565-600.webp 600w, /fotos-apartamentos-web/3N5A0565.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0551-600.webp" srcset="/fotos-apartamentos-web/3N5A0551-600.webp 600w, /fotos-apartamentos-web/3N5A0551.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0371-600.webp" srcset="/fotos-apartamentos-web/3N5A0371-600.webp 600w, /fotos-apartamentos-web/3N5A0371.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0510-600.webp" srcset="/fotos-apartamentos-web/3N5A0510-600.webp 600w, /fotos-apartamentos-web/3N5A0510.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0524-600.webp" srcset="/fotos-apartamentos-web/3N5A0524-600.webp 600w, /fotos-apartamentos-web/3N5A0524.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0563-600.webp" srcset="/fotos-apartamentos-web/3N5A0563-600.webp 600w, /fotos-apartamentos-web/3N5A0563.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0440-600.webp" srcset="/fotos-apartamentos-web/3N5A0440-600.webp 600w, /fotos-apartamentos-web/3N5A0440.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0570-600.webp" srcset="/fotos-apartamentos-web/3N5A0570-600.webp 600w, /fotos-apartamentos-web/3N5A0570.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0499-600.webp" srcset="/fotos-apartamentos-web/3N5A0499-600.webp 600w, /fotos-apartamentos-web/3N5A0499.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0420-600.webp" srcset="/fotos-apartamentos-web/3N5A0420-600.webp 600w, /fotos-apartamentos-web/3N5A0420.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0455-600.webp" srcset="/fotos-apartamentos-web/3N5A0455-600.webp 600w, /fotos-apartamentos-web/3N5A0455.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0509-600.webp" srcset="/fotos-apartamentos-web/3N5A0509-600.webp 600w, /fotos-apartamentos-web/3N5A0509.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0402-600.webp" srcset="/fotos-apartamentos-web/3N5A0402-600.webp 600w, /fotos-apartamentos-web/3N5A0402.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0530-600.webp" srcset="/fotos-apartamentos-web/3N5A0530-600.webp 600w, /fotos-apartamentos-web/3N5A0530.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0488-600.webp" srcset="/fotos-apartamentos-web/3N5A0488-600.webp 600w, /fotos-apartamentos-web/3N5A0488.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0422-600.webp" srcset="/fotos-apartamentos-web/3N5A0422-600.webp 600w, /fotos-apartamentos-web/3N5A0422.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0522-600.webp" srcset="/fotos-apartamentos-web/3N5A0522-600.webp 600w, /fotos-apartamentos-web/3N5A0522.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0583-600.webp" srcset="/fotos-apartamentos-web/3N5A0583-600.webp 600w, /fotos-apartamentos-web/3N5A0583.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0584-600.webp" srcset="/fotos-apartamentos-web/3N5A0584-600.webp 600w, /fotos-apartamentos-web/3N5A0584.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0462-600.webp" srcset="/fotos-apartamentos-web/3N5A0462-600.webp 600w, /fotos-apartamentos-web/3N5A0462.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0451-600.webp" srcset="/fotos-apartamentos-web/3N5A0451-600.webp 600w, /fotos-apartamentos-web/3N5A0451.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0453-600.webp" srcset="/fotos-apartamentos-web/3N5A0453-600.webp 600w, /fotos-apartamentos-web/3N5A0453.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0580-600.webp" srcset="/fotos-apartamentos-web/3N5A0580-600.webp 600w, /fotos-apartamentos-web/3N5A0580.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0469-600.webp" srcset="/fotos-apartamentos-web/3N5A0469-600.webp 600w, /fotos-apartamentos-web/3N5A0469.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0424-600.webp" srcset="/fotos-apartamentos-web/3N5A0424-600.webp 600w, /fotos-apartamentos-web/3N5A0424.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0390-600.webp" srcset="/fotos-apartamentos-web/3N5A0390-600.webp 600w, /fotos-apartamentos-web/3N5A0390.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0370-600.webp" srcset="/fotos-apartamentos-web/3N5A0370-600.webp 600w, /fotos-apartamentos-web/3N5A0370.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0577-600.webp" srcset="/fotos-apartamentos-web/3N5A0577-600.webp 600w, /fotos-apartamentos-web/3N5A0577.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0494-600.webp" srcset="/fotos-apartamentos-web/3N5A0494-600.webp 600w, /fotos-apartamentos-web/3N5A0494.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0454-600.webp" srcset="/fotos-apartamentos-web/3N5A0454-600.webp 600w, /fotos-apartamentos-web/3N5A0454.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0435-600.webp" srcset="/fotos-apartamentos-web/3N5A0435-600.webp 600w, /fotos-apartamentos-web/3N5A0435.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0487-600.webp" srcset="/fotos-apartamentos-web/3N5A0487-600.webp 600w, /fotos-apartamentos-web/3N5A0487.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0561-600.webp" srcset="/fotos-apartamentos-web/3N5A0561-600.webp 600w, /fotos-apartamentos-web/3N5A0561.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0528-600.webp" srcset="/fotos-apartamentos-web/3N5A0528-600.webp 600w, /fotos-apartamentos-web/3N5A0528.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0516-600.webp" srcset="/fotos-apartamentos-web/3N5A0516-600.webp 600w, /fotos-apartamentos-web/3N5A0516.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0441-600.webp" srcset="/fotos-apartamentos-web/3N5A0441-600.webp 600w, /fotos-apartamentos-web/3N5A0441.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0414-600.webp" srcset="/fotos-apartamentos-web/3N5A0414-600.webp 600w, /fotos-apartamentos-web/3N5A0414.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0446-600.webp" srcset="/fotos-apartamentos-web/3N5A0446-600.webp 600w, /fotos-apartamentos-web/3N5A0446.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0484-600.webp" srcset="/fotos-apartamentos-web/3N5A0484-600.webp 600w, /fotos-apartamentos-web/3N5A0484.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0531-600.webp" srcset="/fotos-apartamentos-web/3N5A0531-600.webp 600w, /fotos-apartamentos-web/3N5A0531.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0572-600.webp" srcset="/fotos-apartamentos-web/3N5A0572-600.webp 600w, /fotos-apartamentos-web/3N5A0572.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0540-600.webp" srcset="/fotos-apartamentos-web/3N5A0540-600.webp 600w, /fotos-apartamentos-web/3N5A0540.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0473-600.webp" srcset="/fotos-apartamentos-web/3N5A0473-600.webp 600w, /fotos-apartamentos-web/3N5A0473.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0523-600.webp" srcset="/fotos-apartamentos-web/3N5A0523-600.webp 600w, /fotos-apartamentos-web/3N5A0523.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0543-600.webp" srcset="/fotos-apartamentos-web/3N5A0543-600.webp 600w, /fotos-apartamentos-web/3N5A0543.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0399-600.webp" srcset="/fotos-apartamentos-web/3N5A0399-600.webp 600w, /fotos-apartamentos-web/3N5A0399.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0571-600.webp" srcset="/fotos-apartamentos-web/3N5A0571-600.webp 600w, /fotos-apartamentos-web/3N5A0571.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0505-600.webp" srcset="/fotos-apartamentos-web/3N5A0505-600.webp 600w, /fotos-apartamentos-web/3N5A0505.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0564-600.webp" srcset="/fotos-apartamentos-web/3N5A0564-600.webp 600w, /fotos-apartamentos-web/3N5A0564.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0588-600.webp" srcset="/fotos-apartamentos-web/3N5A0588-600.webp 600w, /fotos-apartamentos-web/3N5A0588.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0416-600.webp" srcset="/fotos-apartamentos-web/3N5A0416-600.webp 600w, /fotos-apartamentos-web/3N5A0416.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0574-600.webp" srcset="/fotos-apartamentos-web/3N5A0574-600.webp 600w, /fotos-apartamentos-web/3N5A0574.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0549-600.webp" srcset="/fotos-apartamentos-web/3N5A0549-600.webp 600w, /fotos-apartamentos-web/3N5A0549.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0386-600.webp" srcset="/fotos-apartamentos-web/3N5A0386-600.webp 600w, /fotos-apartamentos-web/3N5A0386.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0438-600.webp" srcset="/fotos-apartamentos-web/3N5A0438-600.webp 600w, /fotos-apartamentos-web/3N5A0438.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0518-600.webp" srcset="/fotos-apartamentos-web/3N5A0518-600.webp 600w, /fotos-apartamentos-web/3N5A0518.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0547-600.webp" srcset="/fotos-apartamentos-web/3N5A0547-600.webp 600w, /fotos-apartamentos-web/3N5A0547.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0545-600.webp" srcset="/fotos-apartamentos-web/3N5A0545-600.webp 600w, /fotos-apartamentos-web/3N5A0545.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0476-600.webp" srcset="/fotos-apartamentos-web/3N5A0476-600.webp 600w, /fotos-apartamentos-web/3N5A0476.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0417-600.webp" srcset="/fotos-apartamentos-web/3N5A0417-600.webp 600w, /fotos-apartamentos-web/3N5A0417.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0403-600.webp" srcset="/fotos-apartamentos-web/3N5A0403-600.webp 600w, /fotos-apartamentos-web/3N5A0403.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0515-600.webp" srcset="/fotos-apartamentos-web/3N5A0515-600.webp 600w, /fotos-apartamentos-web/3N5A0515.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0490-600.webp" srcset="/fotos-apartamentos-web/3N5A0490-600.webp 600w, /fotos-apartamentos-web/3N5A0490.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0486-600.webp" srcset="/fotos-apartamentos-web/3N5A0486-600.webp 600w, /fotos-apartamentos-web/3N5A0486.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0384-600.webp" srcset="/fotos-apartamentos-web/3N5A0384-600.webp 600w, /fotos-apartamentos-web/3N5A0384.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0374-600.webp" srcset="/fotos-apartamentos-web/3N5A0374-600.webp 600w, /fotos-apartamentos-web/3N5A0374.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0538-600.webp" srcset="/fotos-apartamentos-web/3N5A0538-600.webp 600w, /fotos-apartamentos-web/3N5A0538.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0542-600.webp" srcset="/fotos-apartamentos-web/3N5A0542-600.webp 600w, /fotos-apartamentos-web/3N5A0542.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0513-600.webp" srcset="/fotos-apartamentos-web/3N5A0513-600.webp 600w, /fotos-apartamentos-web/3N5A0513.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0506-600.webp" srcset="/fotos-apartamentos-web/3N5A0506-600.webp 600w, /fotos-apartamentos-web/3N5A0506.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0461-600.webp" srcset="/fotos-apartamentos-web/3N5A0461-600.webp 600w, /fotos-apartamentos-web/3N5A0461.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0378-600.webp" srcset="/fotos-apartamentos-web/3N5A0378-600.webp 600w, /fotos-apartamentos-web/3N5A0378.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0391-600.webp" srcset="/fotos-apartamentos-web/3N5A0391-600.webp 600w, /fotos-apartamentos-web/3N5A0391.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0375-600.webp" srcset="/fotos-apartamentos-web/3N5A0375-600.webp 600w, /fotos-apartamentos-web/3N5A0375.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+          <img src="/fotos-apartamentos-web/3N5A0498-600.webp" srcset="/fotos-apartamentos-web/3N5A0498-600.webp 600w, /fotos-apartamentos-web/3N5A0498.webp 1600w" sizes="(max-width: 640px) 100vw, 33vw" alt="Apartamento" style="width:100%; height:160px; object-fit:cover; border-radius:10px" loading="lazy" />
+        
+      </div>
+    
+  </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container" style="padding:18px 24px; display:flex; align-items:center; justify-content:center; gap:10px; opacity:.9; flex-wrap:wrap">
+      <div style="display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap">
+        <img src="/static/img/logo.svg" alt="Motel Bela Vista" style="height:18px; width:auto; display:block" />
+        <div style="font-size:.92rem">CNPJ: 03.260.863/0001-96 desde 1999</div>
+      </div>
+    </div>
+  </footer>
+
+  
+  
+  
+  
+  <div class="mapbar">
+    <div class="wrap">
+      <div class="info">
+        <div class="line"><strong>Motel Bela Vista</strong></div>
+        <div class="line"><span class="label">Endereço:</span> Rua Guarani 212, Rio Pardo RS, CEP 96640-000, Brasil</div>
+        <div class="line"><span class="label">Telefone/WhatsApp:</span> <a href="https://wa.me/5551995843009?text=Ol%C3%A1%2C+gostaria+de+informa%C3%A7%C3%B5es" target="_blank">(51)99584-3009</a></div>
+        <div class="line"><span class="label">Horário:</span> Atendimento 24h</div>
+        
+          <div class="line"><span class="label">Email:</span> <a href="mailto:motelbelavistarp@gmail.com">motelbelavistarp@gmail.com</a> <span class="label">(clique para enviar)</span></div>
+        
+        <div style="display:flex; gap:10px; flex-wrap:wrap">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Motel%20Bela%20Vista%2C%20Rua%20Guarani%20212%2C%20Rio%20Pardo%20RS%2C%20CEP%2096640-000%2C%20Brasil" target="_blank">Como chegar</a>
+        </div>
+      </div>
+      <div>
+        <iframe src="https://www.google.com/maps?output=embed&amp;q=Motel%20Bela%20Vista%2C%20Rua%20Guarani%20212%2C%20Rio%20Pardo%20RS%2C%20CEP%2096640-000%2C%20Brasil" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" style="padding:10px 24px; display:flex; align-items:center; justify-content:flex-end; gap:10px; opacity:.9; flex-wrap:wrap">
+    <div style="display:flex; align-items:center; gap:8px; justify-content:flex-end; flex-wrap:wrap; text-align:right">
+  <span style="opacity:.8">Desenvolvido por</span>
+  <img src="/static/img/herzog-developer-icon.svg" alt="Herzog Developer" style="height:18px; width:auto; display:block" />
+  <span style="font-weight:700">Herzog Developer</span>
+</div>
+  </div>
+</body>
+</html>
